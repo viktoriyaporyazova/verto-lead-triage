@@ -13,6 +13,8 @@ Built for the VertoDigital AI Engineer (A&A) interview task, 2026.
 
 ## How it works
 
+![Workflow in n8n](workflow.png)
+
 ```
 Start button (in real use: a webhook from the website form)
   → Read the submissions (Google Sheets)
